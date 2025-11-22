@@ -2,6 +2,21 @@
 
 This project provides build scripts to run Claude Desktop natively on Linux systems. It repackages the official Windows application for Debian-based distributions, producing either `.deb` packages or AppImages.
 
+## 🛡️ Kali AI Assistant - Enhanced Security Testing Edition
+
+**NEW!** This fork includes Kali Linux optimizations and MCP (Model Context Protocol) server integrations for security testing and penetration testing workflows.
+
+### Kali AI Features
+
+- **🔧 Desktop Commander MCP**: Terminal and file system operations
+- **🎯 Project Astro MCP**: Kali Linux security tools (Nmap, Metasploit, SQLMap, Hydra, etc.)
+- **⚡ HexStrike AI MCP**: 150+ cybersecurity tools for automated pentesting
+- **🚀 One-Click Installation**: Automated setup script for all MCP servers
+- **⚙️ Configuration Manager**: Interactive MCP configuration tool
+- **📊 Kali Linux Optimization**: Automatic detection and tool checking
+
+[**→ Read the Full Kali AI Guide**](docs/KALI_AI_GUIDE.md)
+
 **Note:** This is an unofficial build script. For official support, please visit [Anthropic's website](https://www.anthropic.com). For issues with the build script or Linux implementation, please [open an issue](https://github.com/aaddrick/claude-desktop-debian/issues) in this repository.
 
 ## Features
@@ -23,6 +38,32 @@ This project provides build scripts to run Claude Desktop natively on Linux syst
 ![System tray menu on KDE](https://github.com/user-attachments/assets/ba209824-8afb-437c-a944-b53fd9ecd559)
 
 ## Installation
+
+### 🚀 Quick Start: Kali AI Assistant (One-Click)
+
+For Kali Linux users or security professionals wanting the full MCP integration:
+
+```bash
+# Clone this repository
+git clone https://github.com/fishke22/claude-desktop-debian.git
+cd claude-desktop-debian
+
+# Switch to Kali AI branch
+git checkout claude/kali-ai-tool-integration-011CUhmjyxuzUn9kJQXXyAqr
+
+# Run one-click installer
+./install-kali-ai.sh
+```
+
+This will:
+1. Build and install Claude Desktop
+2. Install and configure all MCP servers
+3. Set up Kali Linux optimizations
+4. Create helper scripts for MCP management
+
+**See the [Kali AI Guide](docs/KALI_AI_GUIDE.md) for detailed usage instructions.**
+
+---
 
 ### Using Pre-built Releases
 
@@ -85,6 +126,29 @@ chmod +x ./claude-desktop-*.AppImage
 Model Context Protocol settings are stored in:
 ```
 ~/.config/Claude/claude_desktop_config.json
+```
+
+#### Kali AI MCP Management
+
+After installing with `install-kali-ai.sh`, use these commands:
+
+```bash
+# View current MCP configuration
+kali-ai-mcp status
+
+# Interactive MCP manager
+kali-ai-mcp
+
+# Edit configuration manually
+kali-ai-mcp edit
+
+# Restart Claude Desktop
+kali-ai-mcp restart
+```
+
+Or use the full MCP manager:
+```bash
+./scripts/kali-integration/mcp-manager.sh
 ```
 
 ### Application Logs
